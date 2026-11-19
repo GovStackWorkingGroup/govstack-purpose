@@ -1,0 +1,6 @@
+---
+# Should only include this version's authors
+authors:
+  - name: Nico Lueck
+    roles: [Author]
+    urn: govstack:person:nico-lueck

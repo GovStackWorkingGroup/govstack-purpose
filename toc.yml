@@ -1,0 +1,13 @@
+---
+toc:
+  introduction: []
+  chapters:
+    - why_govstack_exists.md
+    - who_we_are.md
+    - who_we_serve.md
+    - what_we_offer.md
+    - how_we_measure_success.md
+    - get_involved.md
+    - remarks_and_open_questions.md
+  resources:
+    - value_propositions.yml

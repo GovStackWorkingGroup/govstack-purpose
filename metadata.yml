@@ -1,0 +1,15 @@
+---
+name: GovStack Purpose Document
+abstract: |
+  Why GovStack exists, who it is and whom it serves, what it offers and the value each offering
+  delivers, and how GovStack measures its success.
+url: https://specs.govstack.global/purpose # TODO: proposed, confirm with the Editorial Committee
+repository: https://github.com/GovStackWorkingGroup/govstack-purpose # TODO: proposed
+urn: govstack:purpose # TODO: proposed, needs a Publication Proposal (see README.md, Identifiers)
+owner_group: govstack:team:<owner> # TODO: name the owning team
+versions:
+  - version: 0.1-draft
+    url_suffix: /purpose/0.1-draft
+    latest: true
+    release_date:
+    short_description: Converted from the Confluence Purpose Document, version 11.
