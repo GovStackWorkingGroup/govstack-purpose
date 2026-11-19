@@ -1,1 +1,92 @@
+---
+# Value propositions of GovStack.
+#
+# This file defines the value propositions. It is the single source for their identifiers,
+# labels and statements. Chapters present them and link to them, but do not define them; where a
+# chapter and this file differ, this file applies.
+#
+# Every value proposition has a stable identifier, govstack:value:<id>. Reference a value
+# proposition by its identifier, not by its label, its position or its former number.
+# An identifier resolves to the anchor <id> in chapters/what_we_offer.md, for example
+# govstack:value:technical-interoperability -> chapters/what_we_offer.md#technical-interoperability.
+#
+# Entry fields:
+#   urn:           the identifier. Never changed and never reused (GovStack Namespaces, rule 6)
+#   label:         short name
+#   statement:     the value proposition: who gains what, and because of what
+#   beneficiaries: the groups in "Who we serve" that gain it
+#   status:        active, or retired. A retired entry is kept, never deleted
 
+value_propositions:
+
+  - urn: govstack:value:consistent-structure
+    label: Consistent structure
+    statement: >-
+      Implementers can plan an architecture with every stakeholder in the same structure and
+      format, so that plans can be compared, combined and reviewed.
+    beneficiaries: [implementers]
+    status: active
+
+  - urn: govstack:value:ai-native-design
+    label: AI-native design
+    statement: >-
+      Implementers can use AI tools to draft, check and maintain an architecture, because
+      GovStack's rules and formats are written for machines as well as for people.
+    beneficiaries: [implementers]
+    status: active
+
+  - urn: govstack:value:consensus-concepts
+    label: Consensus on concepts
+    statement: >-
+      Implementers can agree with every stakeholder on scope and core concepts before design
+      starts, because everyone uses the same terms and the same architecture.
+    beneficiaries: [implementers]
+    status: active
+
+  - urn: govstack:value:modular-reusable-components
+    label: Modular, reusable components
+    statement: >-
+      Implementers can build a stack from modular components that scale and can be reused across
+      sectors, instead of building the same capability again for each service.
+    beneficiaries: [implementers]
+    status: active
+
+  - urn: govstack:value:technical-interoperability
+    label: Technical interoperability
+    statement: >-
+      Implementers can connect components from different suppliers, because each component
+      implements the same functional requirements and APIs.
+    beneficiaries: [implementers, funders, software and service providers]
+    status: active
+
+  - urn: govstack:value:ai-consumable-interfaces
+    label: AI-consumable interfaces
+    statement: >-
+      Implementers can let AI assistants and agents use government data and services through
+      secure, specified interfaces.
+    beneficiaries: [implementers]
+    status: active
+
+  - urn: govstack:value:verification
+    label: Verification
+    statement: >-
+      Implementers can check that an implementation meets GovStack specifications, using lint and
+      behaviour tests.
+    beneficiaries: [implementers]
+    status: active
+
+  - urn: govstack:value:market-visibility
+    label: Market visibility
+    statement: >-
+      Funders and implementers can find software and services that match their needs before
+      procurement, and providers can show how far their offers fulfil GovStack specifications.
+    beneficiaries: [funders, implementers, software and service providers]
+    status: active
+
+  - urn: govstack:value:human-centred-implementation
+    label: Human-centred implementation
+    statement: >-
+      Implementers can design services around the people who use them and the context they work
+      in, using service patterns, organisational and legal guidance, and a proven methodology.
+    beneficiaries: [implementers]
+    status: active
