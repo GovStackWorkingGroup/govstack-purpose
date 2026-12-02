@@ -14,33 +14,36 @@
 #   urn:           the identifier. Never changed and never reused (GovStack Namespaces, rule 6)
 #   label:         short name
 #   statement:     the value proposition: who gains what, and because of what
-#   beneficiaries: the groups in "Who we serve" that gain it
-#   status:        active, or retired. A retired entry is kept, never deleted
+#   beneficiaries: the groups in "Who we serve" that gain it, by group ID:
+#                    deciders, funders, implementers, practitioners, providers (software and
+#                    service providers), standards-organisations (standards and market-shaping
+#                    organisations), academia, contributors
+#   status:        draft, active, or retired. A retired entry is kept, never deleted
 
 value_propositions:
 
   - urn: govstack:value:consistent-structure
     label: Consistent structure
     statement: >-
-      Implementers can plan an architecture with every stakeholder in the same structure and
+      Deciders, funders and implementers can plan a stack together in the same structure and
       format, so that plans can be compared, combined and reviewed.
-    beneficiaries: [implementers]
+    beneficiaries: [deciders, funders, implementers]
     status: active
 
   - urn: govstack:value:ai-native-design
     label: AI-native design
     statement: >-
-      Implementers can use AI tools to draft, check and maintain an architecture, because
-      GovStack's rules and formats are written for machines as well as for people.
+      Implementers can use AI tools to draft, check and maintain a stack, because GovStack's rules
+      and formats are written for machines as well as for people.
     beneficiaries: [implementers]
     status: active
 
   - urn: govstack:value:consensus-concepts
     label: Consensus on concepts
     statement: >-
-      Implementers can agree with every stakeholder on scope and core concepts before design
-      starts, because everyone uses the same terms and the same architecture.
-    beneficiaries: [implementers]
+      Deciders, funders and implementers can agree on scope and core concepts before design
+      starts, because they all use the same terms and the same architecture.
+    beneficiaries: [deciders, funders, implementers]
     status: active
 
   - urn: govstack:value:modular-reusable-components
@@ -56,7 +59,7 @@ value_propositions:
     statement: >-
       Implementers can connect components from different suppliers, because each component
       implements the same functional requirements and APIs.
-    beneficiaries: [implementers, funders, software and service providers]
+    beneficiaries: [implementers, funders, providers]
     status: active
 
   - urn: govstack:value:ai-consumable-interfaces
@@ -70,9 +73,9 @@ value_propositions:
   - urn: govstack:value:verification
     label: Verification
     statement: >-
-      Implementers can check that an implementation meets GovStack specifications, using lint and
-      behaviour tests.
-    beneficiaries: [implementers]
+      Implementers and funders can check that an implementation meets GovStack specifications,
+      using lint and behaviour tests.
+    beneficiaries: [implementers, funders]
     status: active
 
   - urn: govstack:value:market-visibility
@@ -80,7 +83,7 @@ value_propositions:
     statement: >-
       Funders and implementers can find software and services that match their needs before
       procurement, and providers can show how far their offers fulfil GovStack specifications.
-    beneficiaries: [funders, implementers, software and service providers]
+    beneficiaries: [funders, implementers, providers]
     status: active
 
   - urn: govstack:value:human-centred-implementation
@@ -90,3 +93,13 @@ value_propositions:
       in, using service patterns, organisational and legal guidance, and a proven methodology.
     beneficiaries: [implementers]
     status: active
+
+
+  - urn: govstack:value:integration-examples
+    label: Integration examples
+    statement: >-
+      Implementers, such as developers and architects, can see how services integrate with
+      Building Blocks in practice, including methods, coding practices and API endpoints, before
+      they build their own.
+    beneficiaries: [implementers]
+    status: draft

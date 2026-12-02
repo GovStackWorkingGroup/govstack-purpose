@@ -18,6 +18,12 @@ It was converted from the [Purpose Document](https://govstack-global.atlassian.n
 
 The document is written in British English (centre, organisation, programme, fulfilment).
 
+Conventions used in the chapters:
+
+- Each chapter opens with a one-sentence summary, also stored as `abstract` in its front matter.
+- Sections that are not written yet carry a short *In development* note. The open work itself is listed in [`chapters/remarks_and_open_questions.md`](chapters/remarks_and_open_questions.md), not in the text.
+- "Stack" is the term for the set of components a country combines; "architecture/stack" is not used.
+
 The value propositions are defined in [`resources/value_propositions.yml`](resources/value_propositions.yml): it is the single source for their identifiers, labels and statements. `chapters/what_we_offer.md` presents them in context and links to them. When a value proposition changes, change the register first and the chapter after it.
 
 ## Identifiers
