@@ -18,11 +18,13 @@
 #                    deciders, funders, implementers, practitioners, providers (software and
 #                    service providers), standards-organisations (standards and market-shaping
 #                    organisations), academia, contributors
-#   offerings:     the GovStack offerings that deliver the value, as a list of one or more URNs.
-#                    <name> is a placeholder: the entry stands for all publications of that kind.
-#                    Offerings without an identifier are named in a "No URN yet" comment; the
-#                    list is empty ([]) if none has one. Keep the list in line with the tables
-#                    "How to unlock the value proposition" in chapters/what_we_offer.md
+#   offerings:     what delivers the value, as a list of one or more URNs of offerings
+#                    (govstack:offering:) or publications. A part after "#" names a chapter or
+#                    part of a publication. <name> is a placeholder: the entry stands for all
+#                    publications of that kind. Until the govstack-index repository is live,
+#                    resources/mock_index.yml resolves these URNs to names and links. Keep the
+#                    list in line with "How to unlock the value proposition" in
+#                    chapters/what_we_offer.md
 #   status:        draft, active, or retired. A retired entry is kept, never deleted
 
 value_propositions:
@@ -54,9 +56,10 @@ value_propositions:
       Deciders, funders and implementers can agree on scope and core concepts before design
       starts, because they all use the same terms and the same architecture.
     beneficiaries: [deciders, funders, implementers]
-    # No URN yet: demo environment
     offerings:
-      - govstack:ra:architecture
+      - "govstack:ra:architecture#common-terminology"
+      - "govstack:ra:architecture#interoperability-architecture"
+      - govstack:offering:demo-environment
     status: active
 
   - urn: govstack:value:modular-reusable-components
@@ -67,7 +70,7 @@ value_propositions:
     beneficiaries: [implementers]
     offerings:
       - govstack:spec:cfr
-      - govstack:spec:bb:<name>
+      - "govstack:spec:bb:<name>#functional-requirements"
     status: active
 
   - urn: govstack:value:technical-interoperability
@@ -76,10 +79,12 @@ value_propositions:
       Implementers can connect components from different suppliers, because each component
       implements the same functional requirements and APIs.
     beneficiaries: [implementers, funders, providers]
-    # No URN yet: CFR API Ruleset, marketplace
     offerings:
       - govstack:spec:cfr
-      - govstack:spec:bb:<name>
+      - "govstack:spec:bb:<name>#functional-requirements"
+      - "govstack:spec:cfr#api-ruleset"
+      - "govstack:spec:bb:<name>#api-specification"
+      - govstack:offering:marketplace
     status: active
 
   - urn: govstack:value:ai-consumable-interfaces
@@ -88,10 +93,11 @@ value_propositions:
       Implementers can let AI assistants and agents use government data and services through
       secure, specified interfaces.
     beneficiaries: [implementers]
-    # No URN yet: CFR API Ruleset
     offerings:
       - govstack:spec:cfr
-      - govstack:spec:bb:<name>
+      - "govstack:spec:bb:<name>#functional-requirements"
+      - "govstack:spec:cfr#api-ruleset"
+      - "govstack:spec:bb:<name>#api-specification"
     status: active
 
   - urn: govstack:value:verification
@@ -100,8 +106,8 @@ value_propositions:
       Implementers and funders can check that an implementation meets GovStack specifications,
       using lint and behaviour tests.
     beneficiaries: [implementers, funders]
-    # No URN yet: lint and behaviour test cases
-    offerings: []
+    offerings:
+      - "govstack:spec:bb:<name>#test-cases"
     status: active
 
   - urn: govstack:value:market-visibility
@@ -110,8 +116,8 @@ value_propositions:
       Funders and implementers can find software and services that match their needs before
       procurement, and providers can show how far their offers fulfil GovStack specifications.
     beneficiaries: [funders, implementers, providers]
-    # No URN yet: marketplace
-    offerings: []
+    offerings:
+      - govstack:offering:marketplace
     status: active
 
   - urn: govstack:value:human-centred-implementation
@@ -120,9 +126,12 @@ value_propositions:
       Implementers can design services around the people who use them and the context they work
       in, using service patterns, organisational and legal guidance, and a proven methodology.
     beneficiaries: [implementers]
-    # No URN yet: Service Patterns, Implementation Playbook
     offerings:
-      - govstack:guide:<name>
+      - govstack:guide:service-patterns
+      - govstack:guide:ai-readiness
+      - govstack:guide:security
+      - govstack:guide:eidas-wallet
+      - govstack:guide:implementation-playbook
     status: active
 
 
@@ -133,8 +142,8 @@ value_propositions:
       Building Blocks in practice, including methods, coding practices and API endpoints, before
       they build their own.
     beneficiaries: [implementers]
-    # No URN yet: demo environment
-    offerings: []
+    offerings:
+      - govstack:offering:demo-environment
     status: draft
 
   - urn: govstack:value:applied-knowledge
@@ -144,8 +153,8 @@ value_propositions:
       digital government services and infrastructure are designed, and put it into practice in
       their own institutions, so that the capacity stays there.
     beneficiaries: [deciders, funders, implementers, practitioners, academia, contributors]
-    # No URN yet: learning community
-    offerings: []
+    offerings:
+      - govstack:offering:learning-community
     status: draft
 
   - urn: govstack:value:global-peer-network
@@ -155,6 +164,6 @@ value_propositions:
       experience with peers around the world who face similar challenges, so that they can build
       on what has worked elsewhere and know whom to ask.
     beneficiaries: [deciders, funders, implementers, practitioners, academia, contributors]
-    # No URN yet: learning community
-    offerings: []
+    offerings:
+      - govstack:offering:learning-community
     status: draft

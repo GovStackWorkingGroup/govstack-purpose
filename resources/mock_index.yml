@@ -1,0 +1,163 @@
+---
+# TEMPORARY MOCK. Delete this file when the govstack-index repository is live.
+#
+# Stands in for the GovStack index, so that a tool can render this document. It resolves every
+# identifier used in "offerings" in value_propositions.yml and in "data-urn" in
+# chapters/what_we_offer.md. The identifiers are proposals, not issued, and can still change.
+# Do not reference them from other publications. Their form follows the GovStack Process, chapter
+# GovStack Namespaces (https://github.com/GovStackWorkingGroup/govstack-process). The class
+# "offering" is new and needs approval by the Technical Committee.
+#
+# How to use it: look up an identifier by exact match on "urn", including any part after "#".
+# <name> is a literal part of the identifier here. The entry stands for all Building Block
+# specifications.
+#
+# Entry fields:
+#   urn:       the identifier. A part after "#" names a chapter or part of a publication
+#              (GovStack Namespaces, rule 5)
+#   type:      offering or publication
+#   name:      the text to show for the link
+#   status:    active, or in-development if this document says so
+#   url:       the link target. Always "#" in this mock
+#   offering:  publications only. The offering the publication belongs to
+#   promise:   offerings only. Copied from chapters/what_we_offer.md, which applies if they differ
+
+entries:
+
+  # Offerings
+
+  - urn: govstack:offering:publications
+    type: offering
+    name: Publications
+    status: active
+    url: "#"
+    promise: >-
+      With GovStack publications, countries build their own stack, digital services and
+      infrastructure.
+
+  - urn: govstack:offering:marketplace
+    type: offering
+    name: Marketplace
+    status: active
+    url: "#"
+    promise: >-
+      With the GovStack marketplace, funders and implementers find software and services that fit
+      GovStack before they procure.
+
+  - urn: govstack:offering:demo-environment
+    type: offering
+    name: Demo environment
+    status: active
+    url: "#"
+    promise: >-
+      With the GovStack demo environment, deciders and implementers see Building Blocks working
+      together in realistic government services.
+
+  - urn: govstack:offering:learning-community
+    type: offering
+    name: Learning community
+    status: in-development
+    url: "#"
+    promise: >-
+      With the GovStack learning community, deciders, funders, implementers, practitioners,
+      academia and contributors build their own and their institutions' capacity to design digital
+      government services and infrastructure.
+
+  # Publications: reference architecture
+
+  - urn: "govstack:ra:architecture#common-terminology"
+    type: publication
+    name: Common terminology
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  - urn: "govstack:ra:architecture#interoperability-architecture"
+    type: publication
+    name: Interoperability architecture
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  # Publications: specifications
+
+  # The bare identifier govstack:spec is the Specification Framework itself, not all
+  # specifications (GovStack Namespaces, rule 3).
+  - urn: govstack:spec
+    type: publication
+    name: Specification Framework
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  - urn: govstack:spec:cfr
+    type: publication
+    name: Cross-Functional Requirements
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  - urn: "govstack:spec:cfr#api-ruleset"
+    type: publication
+    name: CFR API Ruleset
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  - urn: "govstack:spec:bb:<name>#functional-requirements"
+    type: publication
+    name: Building Block functional requirements
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  - urn: "govstack:spec:bb:<name>#api-specification"
+    type: publication
+    name: Building Block API specifications
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  - urn: "govstack:spec:bb:<name>#test-cases"
+    type: publication
+    name: Lint and behaviour test cases
+    status: in-development
+    url: "#"
+    offering: govstack:offering:publications
+
+  # Publications: guides
+
+  - urn: govstack:guide:service-patterns
+    type: publication
+    name: Service Patterns
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  - urn: govstack:guide:ai-readiness
+    type: publication
+    name: AI Readiness
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  - urn: govstack:guide:security
+    type: publication
+    name: Security
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  - urn: govstack:guide:eidas-wallet
+    type: publication
+    name: Wallet Building Block eIDAS 2.0 Implementation
+    status: active
+    url: "#"
+    offering: govstack:offering:publications
+
+  - urn: govstack:guide:implementation-playbook
+    type: publication
+    name: Implementation Playbook
+    status: active
+    url: "#"
+    offering: govstack:offering:publications

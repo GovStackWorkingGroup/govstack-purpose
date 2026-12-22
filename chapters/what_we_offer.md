@@ -106,13 +106,13 @@ Countries, meaning their deciders, funders, implementers and practitioners, buil
 | Adopt … | using … | to achieve … |
 |---|---|---|
 | **Rules and format** | <span data-urn="govstack:spec">Specification Framework</span> | [Consistent structure](#consistent-structure), [AI-native design](#ai-native-design) |
-| **Scope and language** | <span data-urn="govstack:ra:architecture">Common terminology</span>, <span data-urn="govstack:ra:architecture">Interoperability architecture</span> | [Consensus on concepts](#consensus-concepts) |
-| **Functionalities** | <span data-urn="govstack:spec:cfr">Cross-Functional Requirements</span>, <span data-urn="govstack:spec:bb:<name>">Building Block functional requirements</span> | [Modular, reusable components](#modular-reusable-components), [Technical interoperability](#technical-interoperability), [AI-consumable interfaces](#ai-consumable-interfaces) |
-| **Interface design** | CFR API Ruleset, <span data-urn="govstack:spec:bb:<name>">Building Block API specifications</span> | [Technical interoperability](#technical-interoperability), [AI-consumable interfaces](#ai-consumable-interfaces) |
-| **Testing mechanism** | Lint and behaviour test cases (to be developed) | [Verification](#verification) |
-| **User experience** | Service Patterns | [Human-centred implementation](#human-centred-implementation) |
-| **Semantic, organisational and legal recommendations** | <span data-urn="govstack:guide:<name>">AI Readiness</span>, <span data-urn="govstack:guide:<name>">Security</span>, <span data-urn="govstack:guide:<name>">Wallet Building Block eIDAS 2.0 Implementation</span>, Implementation Playbook | [Human-centred implementation](#human-centred-implementation) |
-| **Methodology** | Implementation Playbook | [Human-centred implementation](#human-centred-implementation) |
+| **Scope and language** | <span data-urn="govstack:ra:architecture#common-terminology">Common terminology</span>, <span data-urn="govstack:ra:architecture#interoperability-architecture">Interoperability architecture</span> | [Consensus on concepts](#consensus-concepts) |
+| **Functionalities** | <span data-urn="govstack:spec:cfr">Cross-Functional Requirements</span>, <span data-urn="govstack:spec:bb:<name>#functional-requirements">Building Block functional requirements</span> | [Modular, reusable components](#modular-reusable-components), [Technical interoperability](#technical-interoperability), [AI-consumable interfaces](#ai-consumable-interfaces) |
+| **Interface design** | <span data-urn="govstack:spec:cfr#api-ruleset">CFR API Ruleset</span>, <span data-urn="govstack:spec:bb:<name>#api-specification">Building Block API specifications</span> | [Technical interoperability](#technical-interoperability), [AI-consumable interfaces](#ai-consumable-interfaces) |
+| **Testing mechanism** | <span data-urn="govstack:spec:bb:<name>#test-cases">Lint and behaviour test cases</span> (to be developed) | [Verification](#verification) |
+| **User experience** | <span data-urn="govstack:guide:service-patterns">Service Patterns</span> | [Human-centred implementation](#human-centred-implementation) |
+| **Semantic, organisational and legal recommendations** | <span data-urn="govstack:guide:ai-readiness">AI Readiness</span>, <span data-urn="govstack:guide:security">Security</span>, <span data-urn="govstack:guide:eidas-wallet">Wallet Building Block eIDAS 2.0 Implementation</span>, <span data-urn="govstack:guide:implementation-playbook">Implementation Playbook</span> | [Human-centred implementation](#human-centred-implementation) |
+| **Methodology** | <span data-urn="govstack:guide:implementation-playbook">Implementation Playbook</span> | [Human-centred implementation](#human-centred-implementation) |
 
 ## Value proposition of the marketplace
 
