@@ -174,14 +174,14 @@ Implementers, such as developers and architects, can see how services integrate 
 
 ## Value proposition of the learning community
 
-> **Our promise:** With the GovStack learning community, deciders, funders, implementers and practitioners build their own and their institutions' capacity to design digital government services and infrastructure.
+> **Our promise:** With the GovStack learning community, deciders, funders, implementers, practitioners, academia and contributors build their own and their institutions' capacity to design digital government services and infrastructure.
 
 The learning community includes:
 
 - **Women in GovTech Challenge (WIGTC)**
 - **Architects Training**
 
-### What deciders, funders, implementers and practitioners gain
+### What deciders, funders, implementers, practitioners, academia and contributors gain
 
 <a id="applied-knowledge"></a>
 
@@ -189,7 +189,7 @@ The learning community includes:
 
 Identifier: `govstack:value:applied-knowledge`
 
-Deciders, funders, implementers and practitioners can learn how digital government services and infrastructure are designed, and put it into practice in their own institutions, so that the capacity stays there.
+Deciders, funders, implementers, practitioners, academia and contributors can learn how digital government services and infrastructure are designed, and put it into practice in their own institutions, so that the capacity stays there.
 
 <a id="global-peer-network"></a>
 
@@ -197,4 +197,4 @@ Deciders, funders, implementers and practitioners can learn how digital governme
 
 Identifier: `govstack:value:global-peer-network`
 
-Deciders, funders, implementers and practitioners can exchange experience with peers around the world who face similar challenges, so that they can build on what has worked elsewhere and know whom to ask.
+Deciders, funders, implementers, practitioners, academia and contributors can exchange experience with peers around the world who face similar challenges, so that they can build on what has worked elsewhere and know whom to ask.
