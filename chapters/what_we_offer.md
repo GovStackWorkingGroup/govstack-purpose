@@ -49,7 +49,7 @@ Deciders, funders and implementers can plan a stack together in the same structu
 
 Identifier: `govstack:value:ai-native-design`
 
-Implementers can use AI tools to draft, check and maintain a stack, because GovStack's rules and formats are written for machines as well as for people.
+Implementers can make the specifications of their stack AI-native by following GovStack's rules and format, so that AI tools can read, check and maintain them as well as people can.
 
 <a id="consensus-concepts"></a>
 
