@@ -42,8 +42,8 @@ value_propositions:
   - urn: govstack:value:ai-native-design
     label: AI-native design
     statement: >-
-      Implementers can make the specifications of their stack AI-native by following 
-      GovStack's rules and format, so that AI tools can read, check and maintain 
+      Implementers can make the specifications of their stack AI-native by following
+      GovStack's rules and format, so that AI tools can read, check and maintain
       them as well as people can.
     beneficiaries: [implementers]
     offerings:

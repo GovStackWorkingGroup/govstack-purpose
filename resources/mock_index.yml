@@ -17,10 +17,9 @@
 #              (GovStack Namespaces, rule 5)
 #   type:      offering or publication
 #   name:      the text to show for the link
-#   status:    active, or in-development if this document says so
 #   url:       the link target. Always "#" in this mock
 #   offering:  publications only. The offering the publication belongs to
-#   promise:   offerings only. Copied from chapters/what_we_offer.md, which applies if they differ
+#   promise:   offerings only. This file applies if chapters/what_we_offer.md differs
 
 entries:
 
@@ -29,7 +28,6 @@ entries:
   - urn: govstack:offering:publications
     type: offering
     name: Publications
-    status: active
     url: "#"
     promise: >-
       With GovStack publications, countries build their own stack, digital services and
@@ -38,7 +36,6 @@ entries:
   - urn: govstack:offering:marketplace
     type: offering
     name: Marketplace
-    status: active
     url: "#"
     promise: >-
       With the GovStack marketplace, funders and implementers find software and services that fit
@@ -47,7 +44,6 @@ entries:
   - urn: govstack:offering:demo-environment
     type: offering
     name: Demo environment
-    status: active
     url: "#"
     promise: >-
       With the GovStack demo environment, deciders and implementers see Building Blocks working
@@ -56,7 +52,6 @@ entries:
   - urn: govstack:offering:learning-community
     type: offering
     name: Learning community
-    status: in-development
     url: "#"
     promise: >-
       With the GovStack learning community, deciders, funders, implementers, practitioners,
@@ -68,14 +63,12 @@ entries:
   - urn: "govstack:ra:architecture#common-terminology"
     type: publication
     name: Common terminology
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
   - urn: "govstack:ra:architecture#interoperability-architecture"
     type: publication
     name: Interoperability architecture
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
@@ -86,42 +79,36 @@ entries:
   - urn: govstack:spec
     type: publication
     name: Specification Framework
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
   - urn: govstack:spec:cfr
     type: publication
     name: Cross-Functional Requirements
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
   - urn: "govstack:spec:cfr#api-ruleset"
     type: publication
     name: CFR API Ruleset
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
   - urn: "govstack:spec:bb:<name>#functional-requirements"
     type: publication
     name: Building Block functional requirements
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
   - urn: "govstack:spec:bb:<name>#api-specification"
     type: publication
     name: Building Block API specifications
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
   - urn: "govstack:spec:bb:<name>#test-cases"
     type: publication
     name: Lint and behaviour test cases
-    status: in-development
     url: "#"
     offering: govstack:offering:publications
 
@@ -130,34 +117,29 @@ entries:
   - urn: govstack:guide:service-patterns
     type: publication
     name: Service Patterns
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
   - urn: govstack:guide:ai-readiness
     type: publication
     name: AI Readiness
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
   - urn: govstack:guide:security
     type: publication
     name: Security
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
   - urn: govstack:guide:eidas-wallet
     type: publication
     name: Wallet Building Block eIDAS 2.0 Implementation
-    status: active
     url: "#"
     offering: govstack:offering:publications
 
   - urn: govstack:guide:implementation-playbook
     type: publication
     name: Implementation Playbook
-    status: active
     url: "#"
     offering: govstack:offering:publications
