@@ -9,7 +9,9 @@ instructions: >
 
 *How GovStack measures whether it fulfils its purpose.*
 
-*In development.* The first ideas are:
+{% status value="in-development" %}
+
+The first ideas are:
 
 - Countries and funded projects reference GovStack in strategies, architecture decisions, capacity-development training and procurement documents (see [Adoption and impact](https://govstack.global/adoption-impact/)).
 - Software products are tested against GovStack specifications and listed in the [marketplace](https://govstack.global/marketplace/).

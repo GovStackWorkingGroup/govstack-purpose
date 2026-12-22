@@ -13,7 +13,7 @@ GovStack exists so that countries do not have to solve these problems alone. We 
 
 ## Vision and mission
 
-**Vision**: Countries building together, so that everyone, everywhere, is served by a digital government they can trust.
+**Vision**: Everyone, everywhere, is served by a digital government they can trust.
 
 **Mission**: Together, we build an open technical blueprint for a sovereign digital state.
 

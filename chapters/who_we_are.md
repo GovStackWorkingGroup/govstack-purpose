@@ -18,7 +18,22 @@ GovStack has three roles:
 - **Community**: Governments, implementers and experts learn from each other in the GovStack community.
 - **Convener**: GovStack connects governments with suppliers whose offers are aligned with GovStack specifications.
 
-GovStack is not a software vendor, and it does not host or operate government systems. It does not fund projects. It does not replace national decisions or sector-specific standards; it works alongside them.
+What GovStack is not, as myths and facts:
+
+{% myths %}
+{% myth claim="GovStack sells software." %}
+GovStack is not a software vendor. It publishes open specifications that software from many suppliers can implement.
+{% endmyth %}
+{% myth claim="GovStack runs government systems." %}
+GovStack does not host or operate government systems. Countries run their own systems, or decide who runs them.
+{% endmyth %}
+{% myth claim="GovStack funds digital government projects." %}
+GovStack does not fund projects. It gives funders evidence that GovStack-based projects reduce the risk of failure and siloed systems.
+{% endmyth %}
+{% myth claim="GovStack replaces national decisions and sector standards." %}
+GovStack does not replace national decisions or sector-specific standards; it works alongside them. Every decision stays with the country.
+{% endmyth %}
+{% endmyths %}
 
 ## Key terms
 

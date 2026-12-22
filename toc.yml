@@ -1,6 +1,7 @@
 ---
 toc:
-  introduction: []
+  introduction:
+    - story.md
   chapters:
     - why_govstack_exists.md
     - who_we_are.md

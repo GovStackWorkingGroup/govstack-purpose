@@ -46,4 +46,6 @@ Every relationship should benefit both sides. For each group, we state what we d
 
 ## Value proposition of partnerships
 
-*In development, together with the funding model of the new entity.*
+{% status value="in-development" %}
+
+This section is being developed together with the funding model of the new entity.

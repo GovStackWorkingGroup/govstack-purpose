@@ -8,7 +8,7 @@ abstract: What GovStack offers, the qualities all its offerings share, and the p
 
 GovStack's offerings help countries design their digital government services and infrastructure on their own terms. This chapter sets out the qualities all offerings share, and then the promise and the value propositions of each offering.
 
-Each value proposition has a stable identifier in the `govstack:value:` namespace, so that other publications, the marketplace and partners can reference it. The value propositions are defined in [`resources/value_propositions.yml`](../resources/value_propositions.yml). This chapter presents them; where the two differ, the register applies.
+Each value proposition has a stable identifier in the `govstack:value:` namespace, so that contributors can reference it in GovStack publications. The value propositions are defined in [`resources/value_propositions.yml`](../resources/value_propositions.yml). This chapter presents them; where the two differ, the register applies.
 
 ## Qualities of our offerings
 
@@ -20,7 +20,9 @@ Every offering is built to provide three qualities:
 
 ## Value proposition of publications
 
-> **Our promise:** With GovStack publications, countries build their own stack, digital services and infrastructure.
+{% hint style="success" label="Our promise" %}
+With GovStack publications, countries build their own stack, digital services and infrastructure.
+{% endhint %}
 
 A stack is the set of software components, such as Building Blocks, that a country combines to deliver its digital services. "Their own" means sovereign: the country decides what to build and keeps the knowledge to run and change it. The value propositions of publications spell out this promise.
 
@@ -116,7 +118,9 @@ Countries, meaning their deciders, funders, implementers and practitioners, buil
 
 ## Value proposition of the marketplace
 
-> **Our promise:** With the GovStack marketplace, funders and implementers find software and services that fit GovStack before they procure.
+{% hint style="success" label="Our promise" %}
+With the GovStack marketplace, funders and implementers find software and services that fit GovStack before they procure.
+{% endhint %}
 
 The marketplace brings governments looking for software and services together with providers whose offers are aligned with GovStack specifications.
 
@@ -152,7 +156,9 @@ The marketplace also delivers [technical interoperability](#technical-interopera
 
 ## Value proposition of the demo environment ("sandbox")
 
-> **Our promise:** With the GovStack demo environment, deciders and implementers see Building Blocks working together in realistic government services.
+{% hint style="success" label="Our promise" %}
+With the GovStack demo environment, deciders and implementers see Building Blocks working together in realistic government services.
+{% endhint %}
 
 The demo environment shows Building Blocks working together in realistic government services. It helps two audiences: deciders and implementers.
 
@@ -174,7 +180,9 @@ Implementers, such as developers and architects, can see how services integrate 
 
 ## Value proposition of the learning community
 
-> **Our promise:** With the GovStack learning community, deciders, funders, implementers, practitioners, academia and contributors build their own and their institutions' capacity to design digital government services and infrastructure.
+{% hint style="success" label="Our promise" %}
+With the GovStack learning community, deciders, funders, implementers, practitioners, academia and contributors build their own and their institutions' capacity to design digital government services and infrastructure.
+{% endhint %}
 
 The learning community includes:
 
