@@ -104,3 +104,21 @@ value_propositions:
       they build their own.
     beneficiaries: [implementers]
     status: draft
+
+  - urn: govstack:value:applied-knowledge
+    label: Applied knowledge
+    statement: >-
+      Deciders, funders, implementers and practitioners can learn how digital government services
+      and infrastructure are designed, and put it into practice in their own institutions, so
+      that the capacity stays there.
+    beneficiaries: [deciders, funders, implementers, practitioners]
+    status: draft
+
+  - urn: govstack:value:global-peer-network
+    label: Global peer network
+    statement: >-
+      Deciders, funders, implementers and practitioners can exchange experience with peers around
+      the world who face similar challenges, so that they can build on what has worked elsewhere
+      and know whom to ask.
+    beneficiaries: [deciders, funders, implementers, practitioners]
+    status: draft

@@ -23,6 +23,7 @@ Conventions used in the chapters:
 - Each chapter opens with a one-sentence summary, also stored as `abstract` in its front matter.
 - Sections that are not written yet carry a short *In development* note. The open work itself is listed in [`chapters/remarks_and_open_questions.md`](chapters/remarks_and_open_questions.md), not in the text.
 - "Stack" is the term for the set of components a country combines; "architecture/stack" is not used.
+- In the publications table *How to unlock the value proposition*, the column "using …" lists offerings by name, without links. Each name carries its identifier in a `data-urn` attribute, for example `<span data-urn="govstack:spec:cfr">Cross-Functional Requirements</span>`. Readers see only the name; the renderer uses the identifier to fetch the link, and AI agents read it in the source. `<name>` in an identifier is a placeholder: the entry stands for all publications of that kind. A name without `data-urn` has no identifier yet.
 
 The value propositions are defined in [`resources/value_propositions.yml`](resources/value_propositions.yml): it is the single source for their identifiers, labels and statements. `chapters/what_we_offer.md` presents them in context and links to them. When a value proposition changes, change the register first and the chapter after it.
 

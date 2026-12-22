@@ -103,19 +103,16 @@ Implementers can design services around the people who use them and the context 
 
 Countries, meaning their deciders, funders, implementers and practitioners, build their own stack, services and infrastructure by adopting these parts of GovStack's work:
 
-| Adopt … | using … | Identifier | to achieve … |
-|---|---|---|---|
-| **Rules and format** | [Specification Framework](https://specs.govstack.global/architecture/5-specification-framework) | `govstack:spec` | [Consistent structure](#consistent-structure), [AI-native design](#ai-native-design) |
-| **Scope and language** | [Common terminology](https://specs.govstack.global/architecture/2-common-terminology), in the GovStack Architecture | `govstack:ra:architecture` | [Consensus on concepts](#consensus-concepts) |
-| **Scope and language** | [Interoperability architecture](https://specs.govstack.global/architecture/4-interoperability-architecture), in the GovStack Architecture | `govstack:ra:architecture` | [Consensus on concepts](#consensus-concepts) |
-| **Functionalities** | [Cross-Functional Requirements](https://specs.govstack.global/architecture/6-cross-functional-requirements) | `govstack:spec:cfr` | [Modular, reusable components](#modular-reusable-components), [Technical interoperability](#technical-interoperability), [AI-consumable interfaces](#ai-consumable-interfaces) |
-| **Functionalities** | Functional requirements of each Building Block specification | `govstack:spec:bb:<name>` | [Modular, reusable components](#modular-reusable-components), [Technical interoperability](#technical-interoperability), [AI-consumable interfaces](#ai-consumable-interfaces) |
-| **Interface design** | API Ruleset (to be developed) | not assigned yet | [Technical interoperability](#technical-interoperability), [AI-consumable interfaces](#ai-consumable-interfaces) |
-| **Interface design** | API specification of each Building Block specification | `govstack:spec:bb:<name>` | [Technical interoperability](#technical-interoperability), [AI-consumable interfaces](#ai-consumable-interfaces) |
-| **Testing mechanism** | Lint and behaviour test cases (to be developed) | not assigned yet | [Verification](#verification) |
-| **User experience** | [Service Patterns](https://specs.govstack.global/service-patterns) | not assigned yet | [Human-centred implementation](#human-centred-implementation) |
-| **Semantic, organisational and legal recommendations** | GovStack Guides (*link to all Guides in development*) | `govstack:guide:<name>` | [Human-centred implementation](#human-centred-implementation) |
-| **Methodology** | [Implementation Playbook](https://specs.govstack.global/implementation-playbook) | not assigned yet | [Human-centred implementation](#human-centred-implementation) |
+| Adopt … | using … | to achieve … |
+|---|---|---|
+| **Rules and format** | <span data-urn="govstack:spec">Specification Framework</span> | [Consistent structure](#consistent-structure), [AI-native design](#ai-native-design) |
+| **Scope and language** | <span data-urn="govstack:ra:architecture">Common terminology</span>, <span data-urn="govstack:ra:architecture">Interoperability architecture</span> | [Consensus on concepts](#consensus-concepts) |
+| **Functionalities** | <span data-urn="govstack:spec:cfr">Cross-Functional Requirements</span>, <span data-urn="govstack:spec:bb:<name>">Functional requirements of each Building Block specification</span> | [Modular, reusable components](#modular-reusable-components), [Technical interoperability](#technical-interoperability), [AI-consumable interfaces](#ai-consumable-interfaces) |
+| **Interface design** | CFR API Ruleset, <span data-urn="govstack:spec:bb:<name>">API specification of each Building Block specification</span> | [Technical interoperability](#technical-interoperability), [AI-consumable interfaces](#ai-consumable-interfaces) |
+| **Testing mechanism** | Lint and behaviour test cases (to be developed) | [Verification](#verification) |
+| **User experience** | Service Patterns | [Human-centred implementation](#human-centred-implementation) |
+| **Semantic, organisational and legal recommendations** | <span data-urn="govstack:guide:<name>">AI Readiness</span>, <span data-urn="govstack:guide:<name>">Security</span>, <span data-urn="govstack:guide:<name>">Wallet Building Block eIDAS 2.0 Implementation</span>, Implementation Playbook | [Human-centred implementation](#human-centred-implementation) |
+| **Methodology** | Implementation Playbook | [Human-centred implementation](#human-centred-implementation) |
 
 ## Value proposition of the marketplace
 
@@ -175,15 +172,29 @@ Identifier: `govstack:value:integration-examples`
 
 Implementers, such as developers and architects, can see how services integrate with Building Blocks in practice, including methods, coding practices and API endpoints, before they build their own.
 
-## Value proposition of the learning programmes
+## Value proposition of the learning community
 
-> **Our promise:** *In development.*
+> **Our promise:** With the GovStack learning community, deciders, funders, implementers and practitioners build their own and their institutions' capacity to design digital government services and infrastructure.
 
-The learning programmes include:
+The learning community includes:
 
-- **WIGTC**: *description in development.*
-- **Peer-to-peer learning**: *description in development.*
+- **Women in GovTech Challenge (WIGTC)**
+- **Architects Training**
 
-### What participants gain
+### What deciders, funders, implementers and practitioners gain
 
-*In development.*
+<a id="applied-knowledge"></a>
+
+#### Applied knowledge
+
+Identifier: `govstack:value:applied-knowledge`
+
+Deciders, funders, implementers and practitioners can learn how digital government services and infrastructure are designed, and put it into practice in their own institutions, so that the capacity stays there.
+
+<a id="global-peer-network"></a>
+
+#### Global peer network
+
+Identifier: `govstack:value:global-peer-network`
+
+Deciders, funders, implementers and practitioners can exchange experience with peers around the world who face similar challenges, so that they can build on what has worked elsewhere and know whom to ask.

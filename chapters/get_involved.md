@@ -4,8 +4,8 @@ status: draft
 abstract: How each group that GovStack serves can take part in GovStack.
 instructions: >
   This chapter should tell each group in "Who we serve" how to take part in GovStack: joining a
-  Working Group, contributing to a publication, listing an offer in the marketplace, or joining a
-  learning programme.
+  Working Group, contributing to a publication, listing an offer in the marketplace, or joining the
+  learning community.
 ---
 
 *How each group that GovStack serves can take part in GovStack.*
@@ -17,7 +17,7 @@ GovStack is built by the people who use it. Everyone who takes part follows the 
 - **Join a Working Group.** A Working Group is a community of experts around one area of expertise. Each Working Group has a public page and a calendar of its activities. Anyone who is a member of the GovStack Technical Community can join, casually or more permanently.
 - **Contribute to a publication.** GovStack publications are developed openly on [GitHub](https://github.com/GovStackWorkingGroup). Anyone can open an issue or a pull request to comment on a publication or propose a change.
 - **List an offer in the marketplace.** Providers can list software and services that are aligned with GovStack specifications in the [marketplace](https://govstack.global/marketplace/).
-- **Join a learning programme.** The learning programmes are in development.
+- **Join the learning community.** The learning community is in development.
 
 ## Where to start, by group
 
